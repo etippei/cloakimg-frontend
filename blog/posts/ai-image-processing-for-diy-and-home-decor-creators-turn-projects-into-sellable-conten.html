@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Processing for DIY and Home Decor Creators: Turn Projects Into Sellable Conten - CloakImg AI Blog</title>
+    <meta name="description" content="AI Image Processing for DIY and Home Decor Creators: Turn Projects Into Sellable Content 2026
+
+DIY and home decor is one of the most visual niches on...">
+    <link rel="canonical" href="https://cloakimg.com/blog/posts/ai-image-processing-for-diy-and-home-decor-creators-turn-projects-into-sellable-conten.html">
+    <link rel="stylesheet" href="../../common.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .nav-link { font-size: 1.15rem !important; font-weight: 600 !important; padding: 0.7rem 1.4rem !important; }
+        @media (max-width: 768px) { .nav-link { font-size: 0.95rem !important; padding: 0.4rem 0.8rem !important; } }
+        @media (max-width: 480px) { .nav-link { font-size: 0.8rem !important; padding: 0.3rem 0.6rem !important; } }
+        .post-container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+        .post-hero { background: linear-gradient(135deg, #eef2ff 0%, #dbeafe 50%, #ede9fe 100%); border-radius: 2rem; padding: 2.5rem 2rem; margin-bottom: 2rem; text-align: center; }
+        .post-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .post-hero .meta { color: #475569; font-size: 0.95rem; }
+        .post-hero .meta i { margin: 0 4px; }
+        .post-hero .category { display: inline-block; background: #eef2ff; color: #2563eb; padding: 0.2rem 1rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.8rem; }
+        .post-body { background: white; border-radius: 2rem; padding: 2.5rem; border: 1px solid #e2e8f0; }
+        .post-body h2 { font-size: 1.5rem; font-weight: 700; margin-top: 1.8rem; margin-bottom: 0.8rem; }
+        .post-body h3 { font-size: 1.2rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .post-body p { color: #334155; line-height: 1.8; margin-bottom: 1rem; }
+        .post-body ul, .post-body ol { padding-left: 1.5rem; color: #334155; line-height: 1.8; margin-bottom: 1rem; }
+        .post-body code { background: #f1f5f9; padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.9rem; }
+        .post-body pre { background: #f1f5f9; padding: 1rem; border-radius: 12px; overflow-x: auto; font-size: 0.9rem; margin-bottom: 1rem; }
+        .post-body blockquote { border-left: 4px solid #2563eb; padding-left: 1rem; color: #475569; margin: 1rem 0; }
+        .post-body img { max-width: 100%; border-radius: 12px; margin: 1rem 0; }
+        .post-back { display: inline-block; margin-top: 2rem; color: #2563eb; text-decoration: none; font-weight: 500; }
+        .post-back:hover { text-decoration: underline; }
+        .related-tools { margin: 2rem 0; padding: 1.5rem; background: #f8fafc; border-radius: 1.5rem; border: 1px solid #e2e8f0; }
+        .related-tools h3 { text-align: center; margin-bottom: 1.2rem; font-size: 1.1rem; }
+        .related-tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.8rem; text-align: center; }
+        .related-tools-grid a { color: #2563eb; text-decoration: none; font-size: 0.85rem; padding: 0.5rem; border-radius: 8px; background: white; border: 1px solid #e2e8f0; transition: all 0.2s; }
+        .related-tools-grid a:hover { background: #2563eb; color: white; border-color: #2563eb; transform: translateY(-2px); }
+        footer { background: linear-gradient(180deg, #f8fafc, #f1f5f9); border-top: 1px solid #e2e8f0; margin-top: 2rem; padding: 1.5rem 0; }
+        .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; max-width: 1400px; margin: 0 auto; padding: 0 0.5rem; }
+        .footer-right { display: flex; gap: 1.5rem; }
+        .footer-right a { color: #475569; text-decoration: none; font-size: 0.85rem; }
+        .footer-right a:hover { color: #2563eb; }
+        .footer-bottom { text-align: center; font-size: 0.75rem; color: #94a3b8; padding-top: 1rem; margin-top: 1rem; border-top: 1px solid #f1f5f9; }
+        @media (max-width: 768px) { .post-hero h1 { font-size: 1.8rem; } .post-body { padding: 1.5rem; } .footer-content { flex-direction: column; text-align: center; } .footer-right { flex-wrap: wrap; justify-content: center; } }
+    </style>
+</head>
+<body>
+<div class="app-container">
+    <header class="site-header">
+        <div class="logo"><h1>CloakImg <span>AI</span></h1><span>Professional AI Image Toolkit</span></div>
+        <div class="nav-links">
+            <a href="../../index.html" class="nav-link">🏠 Home</a>
+            <a href="../../blog.html" class="nav-link active">📝 Blog</a>
+            <a href="../../tools.html" class="nav-link">🛠️ Tools</a>
+            <a href="../../help.html" class="nav-link">❓ Help</a>
+            <a href="../../pricing.html" class="nav-link">💰 Pricing</a>
+            <a href="../../account.html" class="nav-link">👤 Account</a>
+        </div>
+        <div class="auth-area" id="authWidget"></div>
+    </header>
+
+    <div class="post-container">
+        <div class="post-hero">
+            <div class="category">Tutorial</div>
+            <h1>AI Image Processing for DIY and Home Decor Creators: Turn Projects Into Sellable Conten</h1>
+            <div class="meta">
+                <i class="far fa-calendar"></i> December 07, 2026
+            </div>
+        </div>
+
+        <div class="post-body">
+            <h1 id="ai-image-processing-for-diy-and-home-decor-creators-turn-projects-into-sellable-content-2026">AI Image Processing for DIY and Home Decor Creators: Turn Projects Into Sellable Content (2026)</h1>
+<p>DIY and home decor is one of the most visual niches on the internet. Before-and-after transformations, styling shots, and room reveals are the currency of the niche—and creators who produce polished visuals consistently are the ones who grow, monetize, and get brand deals. Yet DIY projects are messy, homes are hard to photograph, and most creators don't have professional photography backgrounds. AI image processing gives DIY and home decor creators a practical way to turn their projects into stunning, sellable visual content.</p>
+<h2 id="why-visuals-matter-for-diy-and-home-decor-creators">Why Visuals Matter for DIY and Home Decor Creators</h2>
+<h3 id="the-transformation-economy">The Transformation Economy</h3>
+<p>The entire appeal of DIY and home decor content is visual. Viewers want to see the before, the messy middle, and the glorious after.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Before-and-after content gets the most engagement</td>
+<td>Transformations drive growth</td>
+</tr>
+<tr>
+<td>High-quality photos attract brand partnerships</td>
+<td>Polished visuals monetize</td>
+</tr>
+<tr>
+<td>Stunning room shots inspire saves and shares</td>
+<td>Aesthetic content spreads</td>
+</tr>
+<tr>
+<td>Consistent visuals build a recognizable brand</td>
+<td>Consistency drives loyalty</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-great-diy-visuals-do">What Great DIY Visuals Do</h3>
+<ul>
+<li><strong>Inspire</strong> — Show what's possible with effort and creativity</li>
+<li><strong>Demonstrate skill</strong> — Clear photos prove your craftsmanship</li>
+<li><strong>Build trust</strong> — Accurate visuals make tutorials easy to follow</li>
+<li><strong>Sell</strong> — Great photos convert viewers into customers for prints, patterns, and products</li>
+</ul>
+<h2 id="the-diy-creators-visual-challenges">The DIY Creator's Visual Challenges</h2>
+<h3 id="1-unphotogenic-workspaces">1. Unphotogenic Workspaces</h3>
+<p>Garages, basements, and cluttered rooms are the reality of DIY—but not the aesthetic your audience wants.</p>
+<h3 id="2-inconsistent-lighting">2. Inconsistent Lighting</h3>
+<p>Projects are shot at different times of day, in different rooms, with different lighting.</p>
+<h3 id="3-messy-processes">3. Messy Processes</h3>
+<p>The "during" phase of projects is messy, and it's hard to make process shots look good.</p>
+<h3 id="4-before-and-after-consistency">4. Before-and-After Consistency</h3>
+<p>Transformations only impress when lighting, angle, and background are consistent across both images.</p>
+<h3 id="5-high-volume">5. High Volume</h3>
+<p>Successful creators publish constantly—tutorials, reveals, social posts—which demands a lot of visuals.</p>
+<h2 id="how-ai-image-processing-helps-diy-and-home-decor-creators">How AI Image Processing Helps DIY and Home Decor Creators</h2>
+<h3 id="1-background-removal-for-clean-reveals">1. Background Removal for Clean Reveals</h3>
+<p><strong>The challenge:</strong> Finished projects often sit in cluttered rooms that distract from the result.</p>
+<p><strong>The AI solution:</strong> AI background removal isolates furniture, decor pieces, and finished projects, allowing you to place them on clean, styled backgrounds.</p>
+<p><strong>Use cases:</strong>
+- Clean product-style shots of finished projects
+- Before-and-after sets with consistent backgrounds
+- Social media graphics
+- Digital product mockups</p>
+<h3 id="2-ai-upscaling-for-detail">2. AI Upscaling for Detail</h3>
+<p><strong>The challenge:</strong> Phone photos often lack the resolution to show texture, finish, and fine details.</p>
+<p><strong>The AI solution:</strong> AI upscaling adds realistic detail, making wood grain, paint finish, and fabric texture visible.</p>
+<p><strong>Use cases:</strong>
+- Close-up detail shots
+- Tutorial step images
+- Print and digital products
+- Website galleries</p>
+<h3 id="3-image-compression-for-fast-loading">3. Image Compression for Fast Loading</h3>
+<p><strong>The challenge:</strong> Large project photos slow down blog posts and website galleries.</p>
+<p><strong>The AI solution:</strong> AI compression reduces file sizes by 70-80% without losing detail.</p>
+<p><strong>Use cases:</strong>
+- Fast-loading blog posts
+- Quick social media uploads
+- Efficient email newsletters
+- Digital product delivery</p>
+<h3 id="4-image-resizing-for-every-platform">4. Image Resizing for Every Platform</h3>
+<p><strong>The challenge:</strong> Pinterest, Instagram, blogs, and print products all require different dimensions.</p>
+<p><strong>The AI solution:</strong> AI resizing adapts images for every platform.</p>
+<p><strong>Use cases:</strong>
+- Pinterest pins (2:3 ratio)
+- Instagram posts and stories
+- Blog hero images
+- Printable art and patterns</p>
+<h3 id="5-format-conversion">5. Format Conversion</h3>
+<p><strong>The challenge:</strong> Different platforms and print services require different formats.</p>
+<p><strong>The AI solution:</strong> Convert PNG to JPG for smaller files, or keep PNG for transparency.</p>
+<p><strong>Use cases:</strong>
+- Preparing images for various platforms
+- Optimizing file sizes
+- Ensuring compatibility</p>
+<h2 id="the-diy-creators-ai-workflow">The DIY Creator's AI Workflow</h2>
+<h3 id="step-1-capture-consistent-source-photos">Step 1: Capture Consistent Source Photos</h3>
+<table>
+<thead>
+<tr>
+<th>Tip</th>
+<th>Why It Matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use natural light</td>
+<td>Best results with AI enhancement</td>
+</tr>
+<tr>
+<td>Shoot before-and-after from the same angle</td>
+<td>Makes transformations believable</td>
+</tr>
+<tr>
+<td>Keep backgrounds simple during shoots</td>
+<td>Simplifies background removal</td>
+</tr>
+<tr>
+<td>Capture detail shots</td>
+<td>Shows craftsmanship</td>
+</tr>
+<tr>
+<td>Shoot at the highest resolution possible</td>
+<td>More flexibility for editing</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-2-remove-and-replace-backgrounds">Step 2: Remove and Replace Backgrounds</h3>
+<p>Use <strong>CloakImg AI's Background Remover</strong> to:</p>
+<ul>
+<li>Isolate finished projects for clean reveals</li>
+<li>Create consistent before-and-after sets</li>
+<li>Prepare images for digital product mockups</li>
+<li>Build a cohesive visual brand</li>
+</ul>
+<p><strong>Best backgrounds for DIY and home decor:</strong>
+- <strong>White or light gray</strong> — Clean, modern, product-style
+- <strong>Soft neutral tones</strong> — Warm, homey, inviting
+- <strong>Styled backgrounds</strong> — Wood, linen, plants
+- <strong>Transparent</strong> — For compositing and product mockups</p>
+<h3 id="step-3-upscale-for-detail">Step 3: Upscale for Detail</h3>
+<table>
+<thead>
+<tr>
+<th>Use Case</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Detail shots</td>
+<td>Upscale for texture visibility</td>
+</tr>
+<tr>
+<td>Tutorial steps</td>
+<td>Upscale for clarity</td>
+</tr>
+<tr>
+<td>Blog images</td>
+<td>Upscale for high-resolution display</td>
+</tr>
+<tr>
+<td>Print products</td>
+<td>Upscale for print quality</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-4-optimize-for-platforms">Step 4: Optimize for Platforms</h3>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Recommended Size</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pinterest Pin</td>
+<td>1000 x 1500 px</td>
+<td>Resize, compress</td>
+</tr>
+<tr>
+<td>Instagram Post</td>
+<td>1080 x 1080 px</td>
+<td>Resize, compress</td>
+</tr>
+<tr>
+<td>Instagram Story</td>
+<td>1080 x 1920 px</td>
+<td>Resize, compress</td>
+</tr>
+<tr>
+<td>Blog Hero</td>
+<td>1200 px wide</td>
+<td>Resize, compress</td>
+</tr>
+<tr>
+<td>Printable Art</td>
+<td>300 DPI</td>
+<td>Upscale, resize</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-5-create-consistent-branding">Step 5: Create Consistent Branding</h3>
+<p>Use batch processing to apply the same settings across all project images, creating a recognizable brand identity.</p>
+<h2 id="diy-and-home-decor-specific-ai-applications">DIY and Home Decor-Specific AI Applications</h2>
+<h3 id="1-before-and-after-reveals">1. Before-and-After Reveals</h3>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inconsistent backgrounds</td>
+<td>Background removal + batch processing</td>
+</tr>
+<tr>
+<td>Different lighting</td>
+<td>AI enhancement</td>
+</tr>
+<tr>
+<td>Low resolution</td>
+<td>AI upscaling</td>
+</tr>
+<tr>
+<td>Large files</td>
+<td>Compression</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-tutorial-step-images">2. Tutorial Step Images</h3>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cluttered workspaces</td>
+<td>Background removal</td>
+</tr>
+<tr>
+<td>Poor lighting</td>
+<td>AI enhancement</td>
+</tr>
+<tr>
+<td>Inconsistent style</td>
+<td>Batch processing</td>
+</tr>
+<tr>
+<td>Large files</td>
+<td>Compression</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-digital-products">3. Digital Products</h3>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Printable art</td>
+<td>Upscale, resize</td>
+</tr>
+<tr>
+<td>Pattern files</td>
+<td>Upscale, compress</td>
+</tr>
+<tr>
+<td>E-books and guides</td>
+<td>Compress images</td>
+</tr>
+<tr>
+<td>Mockups</td>
+<td>Background removal</td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-social-media-content">4. Social Media Content</h3>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pinterest</td>
+<td>Resize to 1000x1500, compress</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>Resize to 1080x1080</td>
+</tr>
+<tr>
+<td>Instagram Stories</td>
+<td>Resize to 1080x1920</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>Resize to 1080x1920</td>
+</tr>
+</tbody>
+</table>
+<h2 id="before-and-after-ai-for-diy-creators">Before and After: AI for DIY Creators</h2>
+<h3 id="scenario-1-the-cluttered-reveal">Scenario 1: The Cluttered Reveal</h3>
+<p><strong>Before:</strong> A finished furniture project photographed in a cluttered garage.</p>
+<p><strong>After AI background removal:</strong> The piece is isolated on a clean white background, product-style and ready for your shop.</p>
+<h3 id="scenario-2-the-blurry-detail-shot">Scenario 2: The Blurry Detail Shot</h3>
+<p><strong>Before:</strong> A close-up of a paint finish taken on a phone, lacking sharpness.</p>
+<p><strong>After AI upscaling:</strong> A detailed, high-resolution image that shows every brushstroke and texture.</p>
+<h3 id="scenario-3-the-inconsistent-blog">Scenario 3: The Inconsistent Blog</h3>
+<p><strong>Before:</strong> Project photos with different styles, backgrounds, and dimensions.</p>
+<p><strong>After AI batch processing:</strong> A consistent, polished blog that builds trust and looks professional.</p>
+<h2 id="time-and-cost-savings-for-diy-creators">Time and Cost Savings for DIY Creators</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Traditional Method</th>
+<th>AI-Powered Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Background removal (10 photos)</td>
+<td>1-2 hours</td>
+<td>2 minutes</td>
+</tr>
+<tr>
+<td>Upscaling (10 photos)</td>
+<td>30-60 minutes</td>
+<td>3 minutes</td>
+</tr>
+<tr>
+<td>Compression (10 photos)</td>
+<td>15-20 minutes</td>
+<td>30 seconds</td>
+</tr>
+<tr>
+<td>Resizing (10 photos)</td>
+<td>20-30 minutes</td>
+<td>1 minute</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>2-4 hours</strong></td>
+<td><strong>Under 10 minutes</strong></td>
+</tr>
+<tr>
+<td><strong>Cost</strong></td>
+<td><strong>$200+ (designer)</strong></td>
+<td><strong>Free (or low-cost)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="best-practices-for-diy-creators">Best Practices for DIY Creators</h2>
+<h3 id="1-plan-your-shots">1. Plan Your Shots</h3>
+<p>Capture before, during, and after photos from consistent angles and lighting.</p>
+<h3 id="2-show-your-process">2. Show Your Process</h3>
+<p>Process shots build trust and engagement—don't hide the messy middle.</p>
+<h3 id="3-maintain-consistency">3. Maintain Consistency</h3>
+<p>Use the same processing settings across all project images to create a recognizable brand identity.</p>
+<h3 id="4-optimize-for-pinterest">4. Optimize for Pinterest</h3>
+<p>Pinterest is a major traffic source for DIY content. Use the 2:3 ratio and add text overlays.</p>
+<h3 id="5-keep-originals">5. Keep Originals</h3>
+<p>Always keep your original photos. You may want to reprocess them differently later.</p>
+<h2 id="common-mistakes-to-avoid">Common Mistakes to Avoid</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why It Hurts</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cluttered backgrounds</td>
+<td>Distracts from results</td>
+<td>Background removal</td>
+</tr>
+<tr>
+<td>Low resolution</td>
+<td>Can't see detail</td>
+<td>AI upscaling</td>
+</tr>
+<tr>
+<td>Wrong dimensions</td>
+<td>Poor platform display</td>
+<td>AI resizing</td>
+</tr>
+<tr>
+<td>Large file sizes</td>
+<td>Slow loading</td>
+<td>AI compression</td>
+</tr>
+<tr>
+<td>Inconsistent style</td>
+<td>Weak brand identity</td>
+<td>Batch processing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tools-for-diy-creators">Tools for DIY Creators</h2>
+<h3 id="cloakimg-ai-for-diy-and-home-decor">CloakImg AI for DIY and Home Decor</h3>
+<p><strong>CloakImg AI</strong> offers a complete toolkit:</p>
+<ul>
+<li><strong>AI Upscaler</strong> — Detail-rich project photos</li>
+<li><strong>Background Remover</strong> — Clean, product-style reveals</li>
+<li><strong>Compressor</strong> — Fast-loading blogs and shops</li>
+<li><strong>Resizer</strong> — Perfect dimensions for every platform</li>
+<li><strong>PNG to JPG Converter</strong> — Format flexibility</li>
+<li><strong>ID Photo Maker</strong> — Creator profile photos</li>
+</ul>
+<p><strong>Key benefits for DIY creators:</strong>
+- 100% local processing — Unreleased projects stay private
+- Batch processing — Handle entire projects efficiently
+- No file size limits — Process any image
+- Free tier available — 3 uses per day</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI image processing gives DIY and home decor creators a practical way to turn projects into stunning, sellable visual content. From clean before-and-after reveals to high-resolution detail shots, AI tools handle the technical work so you can focus on creating.</p>
+<p>With <strong>CloakImg AI</strong>, you have a complete toolkit for your creative business—all processing locally on your device. Start turning your projects into content that grows your audience and income today.</p>
+<hr />
+<p><strong>Turn Projects Into Content with CloakImg AI:</strong> <a href="https://cloakimg.com/tools/bg-remover">https://cloakimg.com/tools/bg-remover</a></p>
+            <a href="../../blog.html" class="post-back">← Back to Blog</a>
+        </div>
+
+        <div class="related-tools">
+            <h3><i class="fas fa-link" style="color:#2563eb;"></i> Try Our AI Tools</h3>
+            <div class="related-tools-grid">
+                <a href="../../tools/id-photo.html">🪪 ID Photo Maker</a>
+                <a href="../../tools/upscaler.html">✨ AI Upscaler</a>
+                <a href="../../tools/bg-remover.html">🎨 BG Remover</a>
+                <a href="../../tools/compressor.html">🗜️ Compressor</a>
+                <a href="../../tools/convert.html">🔄 PNG to JPG</a>
+                <a href="../../pricing.html">💰 Upgrade to Pro</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left"><i class="fas fa-microchip"></i> CloakImg AI — 100% Local Processing</div>
+            <div class="footer-right">
+                <a href="../../pricing.html">Pricing</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+                <a href="../../terms-of-service.html">Terms</a>
+                <a href="../../cookie-policy.html">Cookies</a>
+                <a href="../../about.html">About</a>
+                <a href="../../contact.html">Contact</a>
+                <a href="../../blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 CloakImg AI. All rights reserved.</div>
+    </footer>
+</div>
+<script src="../../common.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof window.ForgeAuth !== 'undefined' && window.ForgeAuth.renderAuthWidget) {
+            window.ForgeAuth.renderAuthWidget();
+        }
+    });
+</script>
+</body>
+</html>
