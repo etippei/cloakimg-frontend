@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Processing for Photographers Who Sell Prints: Prepare, Price, and Profit - CloakImg AI Blog</title>
+    <meta name="description" content="AI Image Processing for Photographers Who Sell Prints: Prepare, Price, and Profit 2026
+
+Selling prints is one of the most satisfying ways for photogr...">
+    <link rel="canonical" href="https://cloakimg.com/blog/posts/ai-image-processing-for-photographers-who-sell-prints-prepare-price-and-profit.html">
+    <link rel="stylesheet" href="../../common.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .nav-link { font-size: 1.15rem !important; font-weight: 600 !important; padding: 0.7rem 1.4rem !important; }
+        @media (max-width: 768px) { .nav-link { font-size: 0.95rem !important; padding: 0.4rem 0.8rem !important; } }
+        @media (max-width: 480px) { .nav-link { font-size: 0.8rem !important; padding: 0.3rem 0.6rem !important; } }
+        .post-container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+        .post-hero { background: linear-gradient(135deg, #eef2ff 0%, #dbeafe 50%, #ede9fe 100%); border-radius: 2rem; padding: 2.5rem 2rem; margin-bottom: 2rem; text-align: center; }
+        .post-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .post-hero .meta { color: #475569; font-size: 0.95rem; }
+        .post-hero .meta i { margin: 0 4px; }
+        .post-hero .category { display: inline-block; background: #eef2ff; color: #2563eb; padding: 0.2rem 1rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.8rem; }
+        .post-body { background: white; border-radius: 2rem; padding: 2.5rem; border: 1px solid #e2e8f0; }
+        .post-body h2 { font-size: 1.5rem; font-weight: 700; margin-top: 1.8rem; margin-bottom: 0.8rem; }
+        .post-body h3 { font-size: 1.2rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .post-body p { color: #334155; line-height: 1.8; margin-bottom: 1rem; }
+        .post-body ul, .post-body ol { padding-left: 1.5rem; color: #334155; line-height: 1.8; margin-bottom: 1rem; }
+        .post-body code { background: #f1f5f9; padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.9rem; }
+        .post-body pre { background: #f1f5f9; padding: 1rem; border-radius: 12px; overflow-x: auto; font-size: 0.9rem; margin-bottom: 1rem; }
+        .post-body blockquote { border-left: 4px solid #2563eb; padding-left: 1rem; color: #475569; margin: 1rem 0; }
+        .post-body img { max-width: 100%; border-radius: 12px; margin: 1rem 0; }
+        .post-back { display: inline-block; margin-top: 2rem; color: #2563eb; text-decoration: none; font-weight: 500; }
+        .post-back:hover { text-decoration: underline; }
+        .related-tools { margin: 2rem 0; padding: 1.5rem; background: #f8fafc; border-radius: 1.5rem; border: 1px solid #e2e8f0; }
+        .related-tools h3 { text-align: center; margin-bottom: 1.2rem; font-size: 1.1rem; }
+        .related-tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.8rem; text-align: center; }
+        .related-tools-grid a { color: #2563eb; text-decoration: none; font-size: 0.85rem; padding: 0.5rem; border-radius: 8px; background: white; border: 1px solid #e2e8f0; transition: all 0.2s; }
+        .related-tools-grid a:hover { background: #2563eb; color: white; border-color: #2563eb; transform: translateY(-2px); }
+        footer { background: linear-gradient(180deg, #f8fafc, #f1f5f9); border-top: 1px solid #e2e8f0; margin-top: 2rem; padding: 1.5rem 0; }
+        .footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; max-width: 1400px; margin: 0 auto; padding: 0 0.5rem; }
+        .footer-right { display: flex; gap: 1.5rem; }
+        .footer-right a { color: #475569; text-decoration: none; font-size: 0.85rem; }
+        .footer-right a:hover { color: #2563eb; }
+        .footer-bottom { text-align: center; font-size: 0.75rem; color: #94a3b8; padding-top: 1rem; margin-top: 1rem; border-top: 1px solid #f1f5f9; }
+        @media (max-width: 768px) { .post-hero h1 { font-size: 1.8rem; } .post-body { padding: 1.5rem; } .footer-content { flex-direction: column; text-align: center; } .footer-right { flex-wrap: wrap; justify-content: center; } }
+    </style>
+</head>
+<body>
+<div class="app-container">
+    <header class="site-header">
+        <div class="logo"><h1>CloakImg <span>AI</span></h1><span>Professional AI Image Toolkit</span></div>
+        <div class="nav-links">
+            <a href="../../index.html" class="nav-link">🏠 Home</a>
+            <a href="../../blog.html" class="nav-link active">📝 Blog</a>
+            <a href="../../tools.html" class="nav-link">🛠️ Tools</a>
+            <a href="../../help.html" class="nav-link">❓ Help</a>
+            <a href="../../pricing.html" class="nav-link">💰 Pricing</a>
+            <a href="../../account.html" class="nav-link">👤 Account</a>
+        </div>
+        <div class="auth-area" id="authWidget"></div>
+    </header>
+
+    <div class="post-container">
+        <div class="post-hero">
+            <div class="category">Tutorial</div>
+            <h1>AI Image Processing for Photographers Who Sell Prints: Prepare, Price, and Profit</h1>
+            <div class="meta">
+                <i class="far fa-calendar"></i> December 14, 2026
+            </div>
+        </div>
+
+        <div class="post-body">
+            <h1 id="ai-image-processing-for-photographers-who-sell-prints-prepare-price-and-profit-2026">AI Image Processing for Photographers Who Sell Prints: Prepare, Price, and Profit (2026)</h1>
+<p>Selling prints is one of the most satisfying ways for photographers to earn income from their work. Unlike client shoots, print sales are passive—a single image can sell repeatedly, and your best work can generate revenue for years. But print sales come with a technical challenge that trips up many photographers: preparing files that actually print beautifully. AI image processing gives print-selling photographers a practical way to ensure every file is print-ready, every preview looks compelling, and every sale is profitable.</p>
+<h2 id="why-print-preparation-matters">Why Print Preparation Matters</h2>
+<h3 id="the-print-sale-stakes">The Print Sale Stakes</h3>
+<p>A print is a physical product. Unlike a digital download, it can't be corrected after delivery—it either looks stunning on the wall or it doesn't.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poor print quality leads to refunds</td>
+<td>Bad files cost money and reputation</td>
+</tr>
+<tr>
+<td>Resolution determines maximum print size</td>
+<td>Low-res files limit your offerings</td>
+</tr>
+<tr>
+<td>Accurate previews reduce returns</td>
+<td>Customers need to see what they'll get</td>
+</tr>
+<tr>
+<td>Fast-loading galleries drive sales</td>
+<td>Slow stores lose customers</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-print-selling-photographers-need">What Print-Selling Photographers Need</h3>
+<ul>
+<li><strong>High-resolution masters</strong> — Files that print beautifully at large sizes</li>
+<li><strong>Consistent preview galleries</strong> — Fast-loading, professional storefronts</li>
+<li><strong>Accurate color</strong> — Prints that match what customers see online</li>
+<li><strong>Efficient workflows</strong> — Time to create, not just prepare files</li>
+</ul>
+<h2 id="the-print-photographers-visual-challenges">The Print Photographer's Visual Challenges</h2>
+<h3 id="1-resolution-limits">1. Resolution Limits</h3>
+<p>Many photographs—especially older or phone-captured images—don't have enough pixels for large-format printing.</p>
+<h3 id="2-file-size-vs-gallery-speed">2. File Size vs. Gallery Speed</h3>
+<p>High-resolution files are essential for printing but slow down your online store.</p>
+<h3 id="3-print-preview-accuracy">3. Print Preview Accuracy</h3>
+<p>Customers buy based on previews. Previews that don't match the final print lead to disappointment and returns.</p>
+<h3 id="4-consistent-gallery-presentation">4. Consistent Gallery Presentation</h3>
+<p>A print store with inconsistent image styles looks unprofessional and weakens trust.</p>
+<h3 id="5-high-volume-of-file-preparation">5. High Volume of File Preparation</h3>
+<p>Each image needs multiple versions: print master, web preview, thumbnail, and social media assets.</p>
+<h2 id="how-ai-image-processing-helps-print-photographers">How AI Image Processing Helps Print Photographers</h2>
+<h3 id="1-ai-upscaling-for-large-format-printing">1. AI Upscaling for Large-Format Printing</h3>
+<p><strong>The challenge:</strong> Not all images have enough resolution for large prints.</p>
+<p><strong>The AI solution:</strong> AI upscaling adds realistic detail, enabling large-format printing from smaller source files.</p>
+<p><strong>Use cases:</strong>
+- Enlarging older photographs for print sales
+- Preparing files for large canvas and metal prints
+- Meeting print lab resolution requirements
+- Expanding your product range without re-shooting</p>
+<h3 id="2-image-compression-for-fast-galleries">2. Image Compression for Fast Galleries</h3>
+<p><strong>The challenge:</strong> High-resolution print masters slow down your online store.</p>
+<p><strong>The AI solution:</strong> AI compression creates web-optimized previews that load fast while preserving visual quality.</p>
+<p><strong>Use cases:</strong>
+- Fast-loading gallery pages
+- Efficient email marketing
+- Quick social media previews
+- Reduced bandwidth costs</p>
+<h3 id="3-image-resizing-for-print-products">3. Image Resizing for Print Products</h3>
+<p><strong>The challenge:</strong> Different print products require different dimensions and aspect ratios.</p>
+<p><strong>The AI solution:</strong> AI resizing prepares files for every product in your catalog.</p>
+<p><strong>Use cases:</strong>
+- Standard print sizes (8x10, 16x20, 24x36)
+- Canvas and metal prints
+- Calendars, cards, and books
+- Merchandise products</p>
+<h3 id="4-background-removal-for-merchandise">4. Background Removal for Merchandise</h3>
+<p><strong>The challenge:</strong> Turning photographs into merchandise requires clean, transparent assets.</p>
+<p><strong>The AI solution:</strong> AI background removal isolates subjects for apparel, mugs, and other products.</p>
+<p><strong>Use cases:</strong>
+- T-shirt and apparel designs
+- Stickers and decals
+- Product mockups
+- Marketing graphics</p>
+<h3 id="5-format-conversion">5. Format Conversion</h3>
+<p><strong>The challenge:</strong> Print labs and online stores require different file formats.</p>
+<p><strong>The AI solution:</strong> Convert between formats while preserving quality.</p>
+<p><strong>Use cases:</strong>
+- Preparing files for print labs
+- Optimizing gallery previews
+- Ensuring platform compatibility</p>
+<h2 id="the-print-photographers-ai-workflow">The Print Photographer's AI Workflow</h2>
+<h3 id="step-1-select-your-best-work">Step 1: Select Your Best Work</h3>
+<p>Choose images that:
+- Have strong emotional or aesthetic appeal
+- Sell well in your target market
+- Have enough resolution for your largest print size
+- Represent your signature style</p>
+<h3 id="step-2-prepare-print-masters">Step 2: Prepare Print Masters</h3>
+<p>Use <strong>CloakImg AI's Upscaler</strong> to:</p>
+<ul>
+<li>Increase resolution for large-format printing</li>
+<li>Meet print lab requirements</li>
+<li>Prepare files for canvas and metal prints</li>
+<li>Expand your product catalog</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Print Size</th>
+<th>Required Pixels (300 DPI)</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8x10</td>
+<td>2400 x 3000</td>
+<td>Upscale if needed</td>
+</tr>
+<tr>
+<td>16x20</td>
+<td>4800 x 6000</td>
+<td>Upscale 2x</td>
+</tr>
+<tr>
+<td>24x36</td>
+<td>7200 x 10800</td>
+<td>Upscale 4x</td>
+</tr>
+<tr>
+<td>Canvas</td>
+<td>Varies</td>
+<td>Upscale to spec</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-3-create-web-previews">Step 3: Create Web Previews</h3>
+<p>Use <strong>CloakImg AI's Compressor</strong> and <strong>Resizer</strong> to:</p>
+<ul>
+<li>Create fast-loading gallery previews</li>
+<li>Optimize images for your store</li>
+<li>Prepare social media versions</li>
+<li>Build email marketing assets</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Use Case</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gallery preview</td>
+<td>Resize to 1200px, compress</td>
+</tr>
+<tr>
+<td>Thumbnail</td>
+<td>Resize to 400px, compress</td>
+</tr>
+<tr>
+<td>Social media</td>
+<td>Resize to platform specs</td>
+</tr>
+<tr>
+<td>Email marketing</td>
+<td>Compress for fast loading</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-4-prepare-merchandise-assets">Step 4: Prepare Merchandise Assets</h3>
+<p>Use <strong>CloakImg AI's Background Remover</strong> to:</p>
+<ul>
+<li>Isolate subjects for apparel and products</li>
+<li>Create transparent PNGs for print-on-demand</li>
+<li>Prepare designs for stickers and decals</li>
+<li>Build product mockups</li>
+</ul>
+<h3 id="step-5-create-a-consistent-store">Step 5: Create a Consistent Store</h3>
+<p>Use batch processing to apply the same settings across all gallery images, creating a professional, cohesive storefront.</p>
+<h2 id="print-photographer-specific-ai-applications">Print Photographer-Specific AI Applications</h2>
+<h3 id="1-print-masters">1. Print Masters</h3>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low resolution</td>
+<td>AI upscaling</td>
+</tr>
+<tr>
+<td>Wrong dimensions</td>
+<td>Resizing for print sizes</td>
+</tr>
+<tr>
+<td>Large files</td>
+<td>Compression for storage</td>
+</tr>
+<tr>
+<td>Format issues</td>
+<td>Conversion</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-online-store-galleries">2. Online Store Galleries</h3>
+<table>
+<thead>
+<tr>
+<th>Challenge</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slow-loading pages</td>
+<td>Compression</td>
+</tr>
+<tr>
+<td>Inconsistent presentation</td>
+<td>Batch processing</td>
+</tr>
+<tr>
+<td>Wrong dimensions</td>
+<td>Resizing</td>
+</tr>
+<tr>
+<td>Format compatibility</td>
+<td>Conversion</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-merchandise-products">3. Merchandise Products</h3>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T-shirts</td>
+<td>Background removal, upscale</td>
+</tr>
+<tr>
+<td>Posters</td>
+<td>Upscale for large format</td>
+</tr>
+<tr>
+<td>Mugs</td>
+<td>Background removal, resize</td>
+</tr>
+<tr>
+<td>Stickers</td>
+<td>Background removal, resize</td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-marketing-and-social-media">4. Marketing and Social Media</h3>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>AI Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instagram</td>
+<td>Resize to 1080x1080, compress</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>Resize to 1000x1500</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>Resize to 1200x630</td>
+</tr>
+<tr>
+<td>Email</td>
+<td>Compress for fast loading</td>
+</tr>
+</tbody>
+</table>
+<h2 id="before-and-after-ai-for-print-photographers">Before and After: AI for Print Photographers</h2>
+<h3 id="scenario-1-the-low-resolution-landscape">Scenario 1: The Low-Resolution Landscape</h3>
+<p><strong>Before:</strong> A beautiful landscape photo that lacks the resolution for a 24x36 print.</p>
+<p><strong>After AI upscaling:</strong> A high-resolution file that prints beautifully at large sizes, with detail and texture preserved.</p>
+<h3 id="scenario-2-the-slow-gallery">Scenario 2: The Slow Gallery</h3>
+<p><strong>Before:</strong> A print store with large files that load slowly.</p>
+<p><strong>After AI compression:</strong> A fast-loading gallery that showcases your work without the wait.</p>
+<h3 id="scenario-3-the-inconsistent-store">Scenario 3: The Inconsistent Store</h3>
+<p><strong>Before:</strong> Gallery images with different styles, dimensions, and quality levels.</p>
+<p><strong>After AI batch processing:</strong> A consistent, professional storefront that builds trust and drives sales.</p>
+<h2 id="time-and-cost-savings-for-print-photographers">Time and Cost Savings for Print Photographers</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Traditional Method</th>
+<th>AI-Powered Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Upscaling (10 images)</td>
+<td>1-2 hours</td>
+<td>3 minutes</td>
+</tr>
+<tr>
+<td>Compression (10 images)</td>
+<td>15-20 minutes</td>
+<td>30 seconds</td>
+</tr>
+<tr>
+<td>Resizing (10 images)</td>
+<td>20-30 minutes</td>
+<td>1 minute</td>
+</tr>
+<tr>
+<td>Background removal (10 images)</td>
+<td>1-2 hours</td>
+<td>2 minutes</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>3-5 hours</strong></td>
+<td><strong>Under 10 minutes</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="best-practices-for-print-photographers">Best Practices for Print Photographers</h2>
+<h3 id="1-keep-high-resolution-masters">1. Keep High-Resolution Masters</h3>
+<p>Always keep the highest resolution master file for every image you sell.</p>
+<h3 id="2-test-print-before-selling">2. Test Print Before Selling</h3>
+<p>Order a proof print before listing a new image or print size.</p>
+<h3 id="3-calibrate-your-monitor">3. Calibrate Your Monitor</h3>
+<p>Ensure your monitor is calibrated so what you see matches what prints.</p>
+<h3 id="4-optimize-your-store">4. Optimize Your Store</h3>
+<p>Fast-loading galleries keep customers engaged. Compress previews before uploading.</p>
+<h3 id="5-use-accurate-previews">5. Use Accurate Previews</h3>
+<p>Ensure web previews accurately represent the final print.</p>
+<h2 id="common-mistakes-to-avoid">Common Mistakes to Avoid</h2>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why It Hurts</th>
+<th>AI Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low-resolution files</td>
+<td>Can't print large</td>
+<td>AI upscaling</td>
+</tr>
+<tr>
+<td>Slow-loading galleries</td>
+<td>Customers leave</td>
+<td>AI compression</td>
+</tr>
+<tr>
+<td>Inconsistent presentation</td>
+<td>Unprofessional store</td>
+<td>Batch processing</td>
+</tr>
+<tr>
+<td>Wrong dimensions</td>
+<td>Print lab rejections</td>
+<td>AI resizing</td>
+</tr>
+<tr>
+<td>Inaccurate previews</td>
+<td>Returns and refunds</td>
+<td>Calibrated workflow</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tools-for-print-photographers">Tools for Print Photographers</h2>
+<h3 id="cloakimg-ai-for-print-professionals">CloakImg AI for Print Professionals</h3>
+<p><strong>CloakImg AI</strong> offers a complete toolkit:</p>
+<ul>
+<li><strong>AI Upscaler</strong> — Print-ready high-resolution files</li>
+<li><strong>Background Remover</strong> — Merchandise and product assets</li>
+<li><strong>Compressor</strong> — Fast-loading gallery previews</li>
+<li><strong>Resizer</strong> — Perfect dimensions for every product</li>
+<li><strong>PNG to JPG Converter</strong> — Format flexibility</li>
+<li><strong>ID Photo Maker</strong> — Profile and artist photos</li>
+</ul>
+<p><strong>Key benefits for print photographers:</strong>
+- 100% local processing — Your images stay private
+- Batch processing — Handle entire collections efficiently
+- No file size limits — Process any image
+- Free tier available — 3 uses per day</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI image processing gives print-selling photographers a practical way to prepare print-ready files, create compelling previews, and maximize profits from every sale. From upscaling for large-format prints to compressing gallery previews, AI tools handle the technical work so you can focus on your photography.</p>
+<p>With <strong>CloakImg AI</strong>, you have a complete toolkit for your print business—all processing locally on your device. Start preparing, pricing, and profiting from your prints today.</p>
+<hr />
+<p><strong>Sell More Prints with CloakImg AI:</strong> <a href="https://cloakimg.com/tools/upscaler">https://cloakimg.com/tools/upscaler</a></p>
+            <a href="../../blog.html" class="post-back">← Back to Blog</a>
+        </div>
+
+        <div class="related-tools">
+            <h3><i class="fas fa-link" style="color:#2563eb;"></i> Try Our AI Tools</h3>
+            <div class="related-tools-grid">
+                <a href="../../tools/id-photo.html">🪪 ID Photo Maker</a>
+                <a href="../../tools/upscaler.html">✨ AI Upscaler</a>
+                <a href="../../tools/bg-remover.html">🎨 BG Remover</a>
+                <a href="../../tools/compressor.html">🗜️ Compressor</a>
+                <a href="../../tools/convert.html">🔄 PNG to JPG</a>
+                <a href="../../pricing.html">💰 Upgrade to Pro</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left"><i class="fas fa-microchip"></i> CloakImg AI — 100% Local Processing</div>
+            <div class="footer-right">
+                <a href="../../pricing.html">Pricing</a>
+                <a href="../../privacy-policy.html">Privacy</a>
+                <a href="../../terms-of-service.html">Terms</a>
+                <a href="../../cookie-policy.html">Cookies</a>
+                <a href="../../about.html">About</a>
+                <a href="../../contact.html">Contact</a>
+                <a href="../../blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 CloakImg AI. All rights reserved.</div>
+    </footer>
+</div>
+<script src="../../common.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof window.ForgeAuth !== 'undefined' && window.ForgeAuth.renderAuthWidget) {
+            window.ForgeAuth.renderAuthWidget();
+        }
+    });
+</script>
+</body>
+</html>
